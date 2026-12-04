@@ -1,0 +1,6 @@
+{
+  "name": "Student Planner – Quản lý học tập sinh viên",
+  "description": "Ứng dụng quản lý thời khóa biểu, bài tập và công việc cá nhân dành cho sinh viên đại học.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
